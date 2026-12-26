@@ -1,0 +1,21 @@
+{
+  "name": "rainy-alley",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "夕暮れの路地 — After the Rain: a procedural Japanese alley walk in Three.js r188 (WebGPU + TSL, SSGI/SSR HDR pipeline).",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "tour": "node tools/tour.mjs --out shots/final --wait 3400",
+    "walktest": "node tools/walktest.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.1",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}
